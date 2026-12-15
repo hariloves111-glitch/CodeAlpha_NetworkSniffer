@@ -1,0 +1,25 @@
+[11:41:38] TCP  10.28.26.18:51305 -> 104.21.4.210:80 len=462 PA
+    Payload: b'GET /js/theme.js HTTP/1.1\r\nHost: httpforever.com\r\nConnection: keep-alive\r\nUser-A'
+[11:41:38] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=54 A
+[11:41:38] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=1414 A
+    Payload: b'HTTP/1.1 304 Not Modified\r\nDate: Tue, 15 Dec 2026 06:11:27 GMT\r\nConnection: keep'
+[11:41:38] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=145 PA
+    Payload: b':true}\r\nCache-Control: max-age=3600\r\ncf-cache-status: HIT\r\nCF-RAY: a6a34a7fa9175'
+[11:41:38] TCP  10.28.26.18:51305 -> 104.21.4.210:80 len=54 A
+[11:41:41] TCP  10.28.26.18:51305 -> 104.21.4.210:80 len=582 PA
+    Payload: b'GET / HTTP/1.1\r\nHost: httpforever.com\r\nConnection: keep-alive\r\nCache-Control: ma'
+[11:41:41] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=54 A
+[11:41:41] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=1414 A
+    Payload: b'HTTP/1.1 304 Not Modified\r\nDate: Tue, 15 Dec 2026 06:11:30 GMT\r\nConnection: keep'
+[11:41:41] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=110 PA
+    Payload: b'-cache-status: DYNAMIC\r\nCF-RAY: a6a34a921bec5fe7-SIN\r\n\r\n'
+[11:41:41] TCP  10.28.26.18:51305 -> 104.21.4.210:80 len=54 A
+[11:41:41] TCP  10.28.26.18:51305 -> 104.21.4.210:80 len=480 PA
+    Payload: b'GET /css/style.css HTTP/1.1\r\nHost: httpforever.com\r\nConnection: keep-alive\r\nUser'
+[11:41:41] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=54 A
+[11:41:41] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=1414 A
+    Payload: b'HTTP/1.1 304 Not Modified\r\nDate: Tue, 15 Dec 2026 06:11:30 GMT\r\nConnection: keep'
+[11:41:42] TCP  104.21.4.210:80 -> 10.28.26.18:51305 len=146 PA
+    Payload: b'":true}\r\nCache-Control: max-age=3600\r\ncf-cache-status: HIT\r\nCF-RAY: a6a34a93edc6'
+[11:41:42] TCP  10.28.26.18:51305 -> 104.21.4.210:80 len=54 A
+[11:41:49] UDP  10.28.26.18:60128 -> 10.28.26.160:53 len=75 
